@@ -1,0 +1,8 @@
+- [[Home]]
+- [[Waystones]]
+- [[Teleporting]]
+- [[Blocks and items]]
+- [[Names]]
+- [[World generation]]
+- [[Configuration]]
+- [[Compatibility]]
