@@ -4,10 +4,10 @@ Two blocks tall. The variants differ only in looks.
 
 | Block | Ring block in the recipe |
 |---|---|
-| Waystone | stone bricks, any kind |
+| Waystone | smooth stone |
 | Sandy Waystone | sandstone, any kind |
 | Mossy Waystone | mossy cobblestone |
-| Stone Brick Waystone | plain stone bricks |
+| Stone Brick Waystone | stone bricks |
 | Mossy Stone Brick Waystone | mossy stone bricks |
 | Nether Waystone | Nether bricks |
 | End Waystone | end stone |
