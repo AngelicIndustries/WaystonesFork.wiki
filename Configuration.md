@@ -36,7 +36,7 @@ See [[Names]].
 | `nameBeginnings` | 25 syllables | First part of random names. |
 | `nameMiddles` | 20 syllables | Middle part of random names. |
 | `nameEndings` | 13 syllables | Last part of random names. |
-| `nameBiomeWords` | 15 entries | Word added to random names by biome, as `<biome dictionary type>=<word>`. |
+| `nameBiomeWords` | 17 entries | Word added to random names by biome, as `<biome dictionary type>=<word>` or `biomic:<tag>=<word>`. |
 
 ## worldgen
 
@@ -49,6 +49,16 @@ See [[World generation]].
 | `sandyWaystonePathBlocks` | `minecraft:sandstone` | Village path blocks that make the village waystone sandy. |
 | `mossyWaystonePathBlocks` | empty | Village path blocks that make the village waystone mossy. |
 | `villageNamesCompat` | `true` | Village waystones are named by [Village Names](Compatibility). |
+
+## antiqueatlas
+
+See [Antique Atlas](Compatibility).
+
+| Option | Default | Effect |
+|---|---|---|
+| `antiqueAtlasMarkers` | `true` | Discovering a waystone marks it on your atlases. |
+| `antiqueAtlasGlobalMarkers` | `true` | Global waystones are marked on every atlas. |
+| `antiqueAtlasRequireItem` | `true` | Markers are only added to or removed from atlases you carry. Off: also on atlases you carried before. |
 
 ## client
 

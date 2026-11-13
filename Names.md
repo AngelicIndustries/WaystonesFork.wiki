@@ -26,16 +26,20 @@ Suggestions are made by each player's game. In `auto` mode the server names the 
 
 A name is taken if a global waystone or one of your own waystones has it.
 
-`nameBiomeWords` entries are `<biome dictionary type>=<word>`. The first entry whose type the biome has is used, so order matters. Modded biomes work if they are in Forge's biome dictionary. An entry without a word, like `NETHER=`, ends the search with no word. An empty list adds no biome words.
+`nameBiomeWords` entries are `<biome dictionary type>=<word>`, or `biomic:<tag>=<word>` for [Biomic](Compatibility)'s biome tags. The first entry that matches is used, so order matters. Modded biomes work if they are in Forge's biome dictionary. An entry without a word, like `NETHER=`, ends the search with no word. An empty list adds no biome words.
+
+With Biomic, the biome is the one at the waystone's height, so waystones in caves and on sky islands get their own word. Forge has no types for these, so the defaults use Biomic's `CAVE` and `FLOATING_ISLAND` tags. Without Biomic, `biomic:` entries never match.
 
 The default biome words, in order:
 
 | Type | Word |
 |---|---|
+| `biomic:CAVE` | Caves |
+| `biomic:FLOATING_ISLAND` | Skies |
 | `OCEAN` | Ocean |
 | `BEACH` | Beach |
 | `RIVER` | River |
-| `MUSHROOM` | Island |
+| `MUSHROOM` | Fungi |
 | `SWAMP` | Swamps |
 | `JUNGLE` | Jungle |
 | `MESA` | Mesa |

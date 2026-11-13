@@ -16,8 +16,11 @@ Hold Left Shift while hovering an entry to show its buttons:
 |---|---|
 | X | Forgets the waystone, after asking. Not for global waystones. |
 | Pin | Pins or unpins the waystone. Pinned waystones come first, in the order they were pinned. |
+| Waystone marker | With [Antique Atlas](Compatibility), adds the waystone to your atlases or removes it. Shown in place of the XP cost. Bright when the waystone is on your atlas, dim when not, dark without an atlas. |
 
-Hold Left Shift at a waystone to show a Rename button for it, and a Forget button unless it is global. Renaming needs creative mode.
+Hold Left Shift at a waystone to show a Rename button for it, a Forget button unless it is global, and the waystone marker button right of its name. Renaming needs creative mode.
+
+The waystone marker button isn't shown for global waystones while `antiqueAtlasGlobalMarkers` is on, since those are on every atlas already.
 
 The buttons left of the list:
 
