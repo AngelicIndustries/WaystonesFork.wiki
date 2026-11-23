@@ -9,6 +9,8 @@ All of the following mods are optional.
 | Village Names | Village waystones are named after their village (`villageNamesCompat`). |
 | Waila | Shows the name of the waystone you look at. |
 | Twilight Forest, Aether Legacy, Dimensional Doors | Their dimensions have proper names in the menu. Dimensions of other mods show the name the mod gives them. |
+| Supernova | Waystones give colored light in the color of their glow: white, orange for Nether waystones, end portal teal for End waystones. The light follows `waystoneLightLevel` and dims while your cooldown runs. |
+| Backhand | The Warp Stone works from the offhand. |
 | Sound Physics | Waystone sounds play where they happen, so Sound Physics applies to them. |
 | Angelica | The waystone glow works with shader packs. |
 | Catalogue Vintage | Shows the mod's icon and background in the mod list. |
