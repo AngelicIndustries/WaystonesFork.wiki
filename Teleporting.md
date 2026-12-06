@@ -6,7 +6,7 @@ Opens when you right-click an activated waystone, use the [Warp Stone](Blocks-an
 - The list shows five rows and scrolls with the mouse wheel or the scrollbar. The waystone you are at isn't listed.
 - Waystones in other dimensions are listed only if teleporting there is [allowed](#other-dimensions). Creative players see all of them.
 - Each entry shows its XP cost, green if you can pay it and red if not. Entries you can't use yet are greyed out.
-- Hovering an entry shows its distance and coordinates, or its dimension.
+- Hovering an entry shows its distance and coordinates, or its dimension. A name cut short in the list is shown in full above them.
 - Global waystones are yellow. With [Antique Atlas](Compatibility), village waystones show its village icon.
 - If no entry can be used yet, the menu shows "You cannot warp yet!" with a bar for the cooldown.
 
